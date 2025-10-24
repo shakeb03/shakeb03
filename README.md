@@ -1,18 +1,149 @@
+# Hey, I'm Shakeb 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shakeb) 
+**Building AI-powered products that people actually use.**
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=shakeb03&theme=shades-of-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=shakeb03&theme=shades-of-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=shakeb03&theme=shades-of-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I don't just code, I ship. Currently building **[Echoes OS](https://echoesos.com)**, an AI-powered second brain that's live in production with real users.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=shakeb03&theme=dracula&no-frame=false&no-bg=true&margin-w=4)
+---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🚀 What I'm Building
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### **[Echoes OS](https://echoesos.com) - AI Second Brain** 🧠
+*Your personal knowledge graph, powered by AI*
+
+The problem: We consume thousands of pieces of information daily but forget 90% of it. Echoes OS remembers everything for you.
+
+**What makes it special:**
+- 🤖 **AI Agents** that auto-ingest from Gmail & Chrome, intelligently categorizing your digital life
+- 🧠 **Dynamic Context Windows** - Ask anything and it surfaces exactly what you need from your personal data
+- 💾 **Vector Database** (Pinecone) + PostgreSQL for lightning-fast semantic search across all your content
+- 🔐 **Enterprise-grade** - Stripe subscriptions, Auth0 authentication, Sentry monitoring
+- ⚡ **Multi-tenant SaaS** architecture built to scale from day one
+
+**Tech:** Next.js • Fastify • Supabase • LLMs • Pinecone • PostgreSQL • Vercel • Railway
+
+---
+
+### **Toronto Trendspotter - Hyperlocal ML Engine** 📍
+*Netflix recommendations, but for your city*
+
+Built a production ML system that learns what you like and surfaces hidden gems in Toronto.
+
+**The secret sauce:**
+- 🎯 **Real-time ML recommendations** that get smarter with every interaction
+- 🧪 **A/B testing framework** - continuously optimizing which algorithm performs best
+- 🗺️ **Map-based exploration** - because location context matters
+- 📊 **Contextual ranking** - time of day, weather, user mood all influence recommendations
+
+**Tech:** React • TypeScript • FastAPI • AWS EC2 • MongoDB Atlas • Vercel
+
+---
+
+### **RefuLink Canada - iOS Support App** 📱
+*Connecting refugees with Canadian resources when they need it most*
+
+A native iOS app that makes navigating a new country less overwhelming.
+
+**Impact-first design:**
+- 🔒 **Secure by default** - Firebase Auth + Realtime Database
+- 📡 **Real-time updates** - REST API integration for live program availability
+- 🌐 **Offline-first** - Critical info accessible without internet
+
+**Tech:** Swift • Firebase • REST APIs
+
+---
+
+## 💡 Why This Matters
+
+I'm not building todo apps or clones. Every project here solves a real problem:
+- **Echoes OS** → Information overload is killing productivity
+- **Trendspotter** → Generic recommendations miss local context
+- **RefuLink** → Refugees need accessible, trustworthy resources
+
+I build products that ship, scale, and make people's lives measurably better.
+
+---
+
+## 🛠️ Tech I Build With
+
+**AI/ML Stack**
+```
+LLMs • AI Agents • Vector Databases • PyTorch • Pandas • NumPy
+```
+
+**Full-Stack**
+```
+TypeScript • Python • React • Next.js • Node.js • FastAPI • Fastify
+```
+
+**Databases**
+```
+PostgreSQL • MongoDB • Supabase • SQL • NoSQL
+```
+
+**Mobile**
+```
+Swift (iOS Native) • React Native basics
+```
+
+**Cloud & DevOps**
+```
+AWS (Lambda, S3, EC2) • Azure • Vercel • Railway • Docker • Kubernetes • CI/CD
+```
+
+**Product Stack**
+```
+Stripe • Auth0 • Sentry • GitHub Actions • REST APIs • GraphQL
+```
+
+---
+
+## 📈 Impact at a Glance
+
+```
+→ Built production SaaS from 0 to live users in weeks
+→ Architected multi-tenant systems that scale
+→ Shipped ML models serving real-time predictions
+→ Reduced deployment cycles by 50% with automation
+→ Native iOS app helping real people navigate new lives
+→ 45,000+ users impacted by tools I've built
+```
+
+---
+
+## 🎯 What I'm Exploring Next
+
+- Multi-agent AI systems with persistent memory
+- Advanced RAG architectures for enterprise LLM apps
+- Edge computing for sub-100ms inference
+- Next.js 15 + React Server Components in production
+
+---
+
+## 📫 Let's Build Something
+
+I'm always down to chat about AI, product ideas, or challenging technical problems.
+
+**Portfolio:** [shakeb.tech](https://shakeb.tech)  
+**LinkedIn:** [linkedin.com/in/shakeb](https://linkedin.com/in/shakeb)  
+**Email:** shakeb0092@gmail.com
+
+Currently exploring opportunities where I can ship fast and build products that matter.
+
+---
+
+<div align="center">
+
+### 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shakeb03&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&bg_color=0D1117&custom_title=Shakeb's%20GitHub%20Stats&hide_rank=true)
+
+![Contribution Streak](https://github-readme-streak-stats.herokuapp.com/?user=shakeb03&theme=radical&hide_border=true&background=0D1117)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shakeb03&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0D1117&hide=c%2B%2B,html,css&langs_count=6)
+
+---
+
+*Building products that ship, scale, and matter* 🚀
+
+</div>
