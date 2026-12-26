@@ -1,149 +1,84 @@
-# Hey, I'm Shakeb 👋
+# Shakeb
 
-**Building AI-powered products that people actually use.**
+I build AI agents that do real things, like phone calls and emails, and the infrastructure that keeps them from doing the wrong ones.
 
-I don't just code, I ship. Currently building **[Echoes OS](https://echoesos.com)**, an AI-powered second brain that's live in production with real users.
+Full-stack engineer in Toronto. I usually work solo and own the whole thing: interface, backend, agents, and the logs when it breaks.
 
----
+**The short version**
 
-## 🚀 What I'm Building
-
-### **[Echoes OS](https://echoesos.com) - AI Second Brain** 🧠
-*Your personal knowledge graph, powered by AI*
-
-The problem: We consume thousands of pieces of information daily but forget 90% of it. Echoes OS remembers everything for you.
-
-**What makes it special:**
-- 🤖 **AI Agents** that auto-ingest from Gmail & Chrome, intelligently categorizing your digital life
-- 🧠 **Dynamic Context Windows** - Ask anything and it surfaces exactly what you need from your personal data
-- 💾 **Vector Database** (Pinecone) + PostgreSQL for lightning-fast semantic search across all your content
-- 🔐 **Enterprise-grade** - Stripe subscriptions, Auth0 authentication, Sentry monitoring
-- ⚡ **Multi-tenant SaaS** architecture built to scale from day one
-
-**Tech:** Next.js • Fastify • Supabase • LLMs • Pinecone • PostgreSQL • Vercel • Railway
+- Took an AI agent that makes phone calls from idea to the **App Store in 30 days**, alone.
+- Cut p99 time to first useful token by **64%** (1,216ms → 436ms) by running two models at once.
+- Built a sync tool over a weekend. **50–60 people** used it, and the CEO of the company it plugged into asked about making it native.
 
 ---
 
-### **Toronto Trendspotter - Hyperlocal ML Engine** 📍
-*Netflix recommendations, but for your city*
+## Selected work
 
-Built a production ML system that learns what you like and surfaces hidden gems in Toronto.
+### Full-Duplex Orchestration Engine
+*Research, in progress. Repo is private for now.*
 
-**The secret sauce:**
-- 🎯 **Real-time ML recommendations** that get smarter with every interaction
-- 🧪 **A/B testing framework** - continuously optimizing which algorithm performs best
-- 🗺️ **Map-based exploration** - because location context matters
-- 📊 **Contextual ranking** - time of day, weather, user mood all influence recommendations
+Fast models answer quickly. Strong models answer well. I didn't want to choose, so this runs both.
 
-**Tech:** React • TypeScript • FastAPI • AWS EC2 • MongoDB Atlas • Vercel
+```mermaid
+flowchart LR
+    U[User turn] --> F[Fast model]
+    U --> S[Stronger model]
+    F -->|streams right away| M{Already said it?}
+    S -->|reasons in parallel| M
+    M -->|no| A[Swap it silently]
+    M -->|yes| B[Correct it out loud]
+```
+
+The hard part is the merge. Text the user hasn't received yet can be replaced without them noticing. Text they have received can't be unsaid, so it gets a soft correction, the way a person would do it.
+
+| | |
+|---|---|
+| p99 time to first useful token | 1,216ms → **436ms** |
+| Persistent memory cost | under **30ms** at p50 |
+| Harness overhead | under **1ms** at p95 |
+
+### [Index92](https://github.com/shakeb03/index-core)
+*An agent that makes calls and sends emails on your behalf. Python, FastAPI, Swift, Twilio, Vapi, Supabase.*
+
+A chatbot that gets it wrong gives you a bad answer. An agent that gets it wrong has already called someone. So most of the backend is about control:
+
+- **Human approval** built into the task lifecycle, not bolted onto the UI
+- **Idempotent task runs**, so a retry doesn't turn into a second phone call
+- **A dead-letter queue with replay** for the tasks that fail anyway
+- **Task-scoped context**, so an agent on a call sees that task and not your whole account
+- **158 tests** across the workflows, webhooks, and approval paths
+
+Favourite bug: calls kept failing for no obvious reason. I traced it through app logs and call transcripts to a Twilio payload limit, then had the agent pull its context at call time instead. Failed runs in my test calls dropped by half.
+
+### [Mem Bridge](https://github.com/shakeb03/mem-bridge)
+*Moves your Readwise highlights into Mem.ai.*
+
+The integration didn't exist, so I built it. It spread through the Mem community and moved **2,000+ highlights**.
+
+### Also built
+
+- **Echoes OS**: multi-tenant RAG platform with Gmail and Chrome capture, and isolation across auth, embeddings, and retrieval
+- **[Toronto Trendspotter](https://github.com/shakeb03/TrendSpotterV1)**: hybrid recommendation engine for the city, with [a write-up](https://www.shakeb.tech/blog/toronto-trendspotter) on how it works
 
 ---
 
-### **RefuLink Canada - iOS Support App** 📱
-*Connecting refugees with Canadian resources when they need it most*
+## How I work
 
-A native iOS app that makes navigating a new country less overwhelming.
+- **Latency is a product feature.** I measure p99, because that's the one users complain about.
+- **Agents get the least access that works.** Anything irreversible waits for a human.
+- **Read the logs before blaming the model.** It's often the plumbing.
 
-**Impact-first design:**
-- 🔒 **Secure by default** - Firebase Auth + Realtime Database
-- 📡 **Real-time updates** - REST API integration for live program availability
-- 🌐 **Offline-first** - Critical info accessible without internet
+## Tools I reach for
 
-**Tech:** Swift • Firebase • REST APIs
+**Languages** TypeScript, Python, Swift, SQL<br>
+**Product** React, Next.js, Node.js, FastAPI<br>
+**AI** agent orchestration, RAG, Pinecone, pgvector, Twilio, Vapi<br>
+**Infrastructure** PostgreSQL, Supabase, Redis, AWS, Docker, GitHub Actions
 
----
+## Before this
 
-## 💡 Why This Matters
-
-I'm not building todo apps or clones. Every project here solves a real problem:
-- **Echoes OS** → Information overload is killing productivity
-- **Trendspotter** → Generic recommendations miss local context
-- **RefuLink** → Refugees need accessible, trustworthy resources
-
-I build products that ship, scale, and make people's lives measurably better.
+Software Engineer at Innovacx Tech Labs, where I fixed 100+ production issues and cut page load time by 30%. M.S. in Information Systems from Northeastern.
 
 ---
 
-## 🛠️ Tech I Build With
-
-**AI/ML Stack**
-```
-LLMs • AI Agents • Vector Databases • PyTorch • Pandas • NumPy
-```
-
-**Full-Stack**
-```
-TypeScript • Python • React • Next.js • Node.js • FastAPI • Fastify
-```
-
-**Databases**
-```
-PostgreSQL • MongoDB • Supabase • SQL • NoSQL
-```
-
-**Mobile**
-```
-Swift (iOS Native) • React Native basics
-```
-
-**Cloud & DevOps**
-```
-AWS (Lambda, S3, EC2) • Azure • Vercel • Railway • Docker • Kubernetes • CI/CD
-```
-
-**Product Stack**
-```
-Stripe • Auth0 • Sentry • GitHub Actions • REST APIs • GraphQL
-```
-
----
-
-## 📈 Impact at a Glance
-
-```
-→ Built production SaaS from 0 to live users in weeks
-→ Architected multi-tenant systems that scale
-→ Shipped ML models serving real-time predictions
-→ Reduced deployment cycles by 50% with automation
-→ Native iOS app helping real people navigate new lives
-→ 45,000+ users impacted by tools I've built
-```
-
----
-
-## 🎯 What I'm Exploring Next
-
-- Multi-agent AI systems with persistent memory
-- Advanced RAG architectures for enterprise LLM apps
-- Edge computing for sub-100ms inference
-- Next.js 15 + React Server Components in production
-
----
-
-## 📫 Let's Build Something
-
-I'm always down to chat about AI, product ideas, or challenging technical problems.
-
-**Portfolio:** [shakeb.tech](https://shakeb.tech)  
-**LinkedIn:** [linkedin.com/in/shakeb](https://linkedin.com/in/shakeb)  
-**Email:** shakeb0092@gmail.com
-
-Currently exploring opportunities where I can ship fast and build products that matter.
-
----
-
-<div align="center">
-
-### 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shakeb03&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&bg_color=0D1117&custom_title=Shakeb's%20GitHub%20Stats&hide_rank=true)
-
-![Contribution Streak](https://github-readme-streak-stats.herokuapp.com/?user=shakeb03&theme=radical&hide_border=true&background=0D1117)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shakeb03&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0D1117&hide=c%2B%2B,html,css&langs_count=6)
-
----
-
-*Building products that ship, scale, and matter* 🚀
-
-</div>
+[shakeb.tech](https://shakeb.tech) · [LinkedIn](https://www.linkedin.com/in/shakeb) 
